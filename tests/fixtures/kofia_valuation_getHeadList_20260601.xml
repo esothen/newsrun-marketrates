@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?><root><message><proframeHeader>
+<pfmAppName>BIS-KOFIABOND</pfmAppName>
+<pfmSvcName>BISBndSrtPrcSrchSO</pfmSvcName>
+<pfmFnName>getHeadList</pfmFnName>
+<pfmGlobalNo>871205e00afe009c5b6a06369f074d1e</pfmGlobalNo>
+<pfmTrDate>20260602</pfmTrDate>
+<pfmTrTime>20260602154245856</pfmTrTime>
+<pfmClntIp>121.131.76.132</pfmClntIp>
+<pfmResponseDtal></pfmResponseDtal>
+</proframeHeader>
+<systemHeader>
+</systemHeader>
+<BISBndSrtPrcDayListDTO>
+<dbio_total_count_>16</dbio_total_count_>
+<dbio_fetch_seq_>0</dbio_fetch_seq_>
+<dbio_fetch_size_>0</dbio_fetch_size_>
+<dbio_affected_count_>0</dbio_affected_count_>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0003</attrCd>
+<remainTrmCtgy>3월</remainTrmCtgy>
+<remainEngTrmContContent>3m</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0006</attrCd>
+<remainTrmCtgy>6월</remainTrmCtgy>
+<remainEngTrmContContent>6m</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0009</attrCd>
+<remainTrmCtgy>9월</remainTrmCtgy>
+<remainEngTrmContContent>9m</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0100</attrCd>
+<remainTrmCtgy>1년</remainTrmCtgy>
+<remainEngTrmContContent>1y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0106</attrCd>
+<remainTrmCtgy>1년6월</remainTrmCtgy>
+<remainEngTrmContContent>1y6m</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0200</attrCd>
+<remainTrmCtgy>2년</remainTrmCtgy>
+<remainEngTrmContContent>2y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0206</attrCd>
+<remainTrmCtgy>2년6월</remainTrmCtgy>
+<remainEngTrmContContent>2y6m</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0300</attrCd>
+<remainTrmCtgy>3년</remainTrmCtgy>
+<remainEngTrmContContent>3y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0400</attrCd>
+<remainTrmCtgy>4년</remainTrmCtgy>
+<remainEngTrmContContent>4y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0500</attrCd>
+<remainTrmCtgy>5년</remainTrmCtgy>
+<remainEngTrmContContent>5y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>0700</attrCd>
+<remainTrmCtgy>7년</remainTrmCtgy>
+<remainEngTrmContContent>7y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>1000</attrCd>
+<remainTrmCtgy>10년</remainTrmCtgy>
+<remainEngTrmContContent>10y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>1500</attrCd>
+<remainTrmCtgy>15년</remainTrmCtgy>
+<remainEngTrmContContent>15y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>2000</attrCd>
+<remainTrmCtgy>20년</remainTrmCtgy>
+<remainEngTrmContContent>20y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>3000</attrCd>
+<remainTrmCtgy>30년</remainTrmCtgy>
+<remainEngTrmContContent>30y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk />
+<typeNmMrk />
+<creditRnkMrk />
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm />
+<engShotNm />
+<marketEsttypGb />
+<mainSubtic />
+<attrCd>5000</attrCd>
+<remainTrmCtgy>50년</remainTrmCtgy>
+<remainEngTrmContContent>50y</remainEngTrmContContent>
+<innerPrcVlu />
+<reportCompCd />
+<sigaBrnCd />
+<applyGbCd />
+<applyGbCd2 />
+<val1 />
+<val2 />
+<val3 />
+<val4 />
+<val5 />
+<val6 />
+<val7 />
+<val8 />
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+</BISBndSrtPrcDayListDTO></message></root>

@@ -1,0 +1,1854 @@
+<?xml version="1.0" encoding="UTF-8"?><root><message><proframeHeader>
+<pfmAppName>BIS-KOFIABOND</pfmAppName>
+<pfmSvcName>BISLastAskPrcROPSrchSO</pfmSvcName>
+<pfmFnName>listDay</pfmFnName>
+<pfmGlobalNo>9129abf60afe009d093771ecb05b5217</pfmGlobalNo>
+<pfmTrDate>20260604</pfmTrDate>
+<pfmTrTime>20260604144447862</pfmTrTime>
+<pfmClntIp>121.131.76.132</pfmClntIp>
+<pfmResponseDtal></pfmResponseDtal>
+</proframeHeader>
+<systemHeader>
+</systemHeader>
+<BISComDspDatListDTO>
+<dbio_affected_count_>0</dbio_affected_count_>
+<dbio_fetch_size_>0</dbio_fetch_size_>
+<dbio_fetch_seq_>0</dbio_fetch_seq_>
+<dbio_total_count_>18</dbio_total_count_>
+<BISComDspDatDTO>
+<val1>국고채권(1년)</val1>
+<val2>10월 ~ 1년</val2>
+<val3>3.208</val3>
+<val4>3.193</val4>
+<val5>-0.004</val5>
+<val6>  3.197</val6>
+<val7>3.197</val7>
+<val8>2.517</val8>
+<val9>KTB 1y</val9>
+<val10>10m ~ 1y</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3006</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(2년)</val1>
+<val2>1년9월 ~ 2년</val2>
+<val3>3.730</val3>
+<val4>3.683</val4>
+<val5>-0.006</val5>
+<val6>  3.689</val6>
+<val7>3.689</val7>
+<val8>2.792</val8>
+<val9>KTB 2y</val9>
+<val10>1y9m ~ 2y</val10>
+<val11>20260601</val11>
+<val12>20260102</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3019</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(3년)</val1>
+<val2>2년6월 ~ 3년</val2>
+<val3>3.823</val3>
+<val4>3.773</val4>
+<val5>-0.017</val5>
+<val6>  3.790</val6>
+<val7>3.790</val7>
+<val8>2.902</val8>
+<val9>KTB 3y</val9>
+<val10>2y6m ~ 3y</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3000</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(5년)</val1>
+<val2>4년6월 ~ 5년</val2>
+<val3>4.016</val3>
+<val4>3.969</val4>
+<val5>-0.027</val5>
+<val6>  3.996</val6>
+<val7>4.016</val7>
+<val8>3.163</val8>
+<val9>KTB 5y</val9>
+<val10>4y6m ~ 5y</val10>
+<val11>20260515</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3007</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(10년)</val1>
+<val2>9년6월~10년</val2>
+<val3>4.167</val3>
+<val4>4.135</val4>
+<val5>-0.039</val5>
+<val6>  4.174</val6>
+<val7>4.239</val7>
+<val8>3.341</val8>
+<val9>KTB10y</val9>
+<val10>9y6m~10y</val10>
+<val11>20260518</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3013</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(20년)</val1>
+<val2>19년 ~ 20년</val2>
+<val3>4.213</val3>
+<val4>4.171</val4>
+<val5>-0.033</val5>
+<val6>  4.204</val6>
+<val7>4.268</val7>
+<val8>3.323</val8>
+<val9>KTB 20y</val9>
+<val10>19y ~ 20y</val10>
+<val11>20260518</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3014</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(30년)</val1>
+<val2>29년~30년</val2>
+<val3>4.156</val3>
+<val4>4.129</val4>
+<val5>-0.004</val5>
+<val6>  4.133</val6>
+<val7>4.204</val7>
+<val8>3.224</val8>
+<val9>KTB 30y</val9>
+<val10>29y ~ 30y</val10>
+<val11>20260519</val11>
+<val12>20260107</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3017</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국고채권(50년)</val1>
+<val2>47년~50년</val2>
+<val3>4.014</val3>
+<val4>3.995</val4>
+<val5>0.002</val5>
+<val6>  3.993</val6>
+<val7>4.046</val7>
+<val8>3.129</val8>
+<val9>KTB 50y</val9>
+<val10>47y~50y</val10>
+<val11>20260519</val11>
+<val12>20260107</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3018</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>국민주택1종(5년)</val1>
+<val2>4년6월 ~ 5년1월</val2>
+<val3>4.251</val3>
+<val4>4.213</val4>
+<val5>-0.019</val5>
+<val6>  4.232</val6>
+<val7>4.232</val7>
+<val8>3.343</val8>
+<val9>NHB1 5y</val9>
+<val10>4y6m ~ 5y1m</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3008</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>통안증권(91일)</val1>
+<val2>85일 ~ 91일</val2>
+<val3>2.645</val3>
+<val4>2.640</val4>
+<val5>0.000</val5>
+<val6>  2.640</val6>
+<val7>2.640</val7>
+<val8>2.401</val8>
+<val9>MSB 91d</val9>
+<val10>85d ~ 91d</val10>
+<val11>20260602</val11>
+<val12>20260102</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3015</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>통안증권(1년)</val1>
+<val2>10월~1년</val2>
+<val3>3.000</val3>
+<val4>2.991</val4>
+<val5>0.002</val5>
+<val6>  2.989</val6>
+<val7>2.991</val7>
+<val8>2.501</val8>
+<val9>MSB 1y</val9>
+<val10>10m~1y</val10>
+<val11>20260602</val11>
+<val12>20260107</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3016</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>통안증권(2년)</val1>
+<val2>1년9월 ~ 2년</val2>
+<val3>3.735</val3>
+<val4>3.710</val4>
+<val5>0.008</val5>
+<val6>  3.702</val6>
+<val7>3.710</val7>
+<val8>2.825</val8>
+<val9>MSB 2y</val9>
+<val10>1y9m ~ 2y</val10>
+<val11>20260602</val11>
+<val12>20260107</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3003</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>한전채(3년)</val1>
+<val2>2년9월 ~ 3년</val2>
+<val3>4.120</val3>
+<val4>4.076</val4>
+<val5>-0.014</val5>
+<val6>  4.090</val6>
+<val7>4.090</val7>
+<val8>3.169</val8>
+<val9>KEPCO 3y</val9>
+<val10>2y9m ~ 3y</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3002</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>회사채(무보증3년)AA-</val1>
+<val2>2년9월 ~ 3년</val2>
+<val3>4.441</val3>
+<val4>4.397</val4>
+<val5>-0.013</val5>
+<val6>  4.410</val6>
+<val7>4.410</val7>
+<val8>3.418</val8>
+<val9>Corp 3y-non AA-</val9>
+<val10>2y9m ~ 3y</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3009</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>산금채(1년)</val1>
+<val2>10월 ~ 1년1월</val2>
+<val3>3.415</val3>
+<val4>3.402</val4>
+<val5>0.005</val5>
+<val6>  3.397</val6>
+<val7>3.402</val7>
+<val8>2.713</val8>
+<val9>KDB 1y</val9>
+<val10>10m ~ 1y1m</val10>
+<val11>20260602</val11>
+<val12>20260114</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3004</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>회사채(무보증3년)BBB-</val1>
+<val2>2년9월 ~ 3년</val2>
+<val3>10.245</val3>
+<val4>10.205</val4>
+<val5>-0.011</val5>
+<val6> 10.216</val6>
+<val7>10.216</val7>
+<val8>9.281</val8>
+<val9>Corp 3y-non BBB-</val9>
+<val10>2y9m ~ 3y</val10>
+<val11>20260601</val11>
+<val12>20260108</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>3010</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>CD수익률(91일)</val1>
+<val2>80일 ~ 100일</val2>
+<val3 />
+<val4>2.87</val4>
+<val5>0.01</val5>
+<val6>  2.86</val6>
+<val7>2.87</val7>
+<val8>2.68</val8>
+<val9>CD 91d</val9>
+<val10>91d</val10>
+<val11>20260602</val11>
+<val12>20260115</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>4000</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+<BISComDspDatDTO>
+<val1>CP(91일)</val1>
+<val2>85일 ~ 91일</val2>
+<val3>3.06</val3>
+<val4>3.06</val4>
+<val5>0.01</val5>
+<val6>  3.05</val6>
+<val7>3.27</val7>
+<val8>3.05</val8>
+<val9>CP 91d</val9>
+<val10>85d ~ 91d</val10>
+<val11>20260105</val11>
+<val12>20260508</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val17 />
+<val18 />
+<val19 />
+<val20>5000</val20>
+<val21 />
+<val22 />
+<val23 />
+<val24 />
+<val25 />
+<val26 />
+<val27 />
+<val28 />
+<val29 />
+<val30 />
+<val31 />
+<val32 />
+<val33 />
+<val34 />
+<val35 />
+<val36 />
+<val37 />
+<val38 />
+<val39 />
+<val40 />
+<val41 />
+<val42 />
+<val43 />
+<val44 />
+<val45 />
+<val46 />
+<val47 />
+<val48 />
+<val49 />
+<val50 />
+<val51 />
+<val52 />
+<val53 />
+<val54 />
+<val55 />
+<val56 />
+<val57 />
+<val58 />
+<val59 />
+<val60 />
+<val61 />
+<val62 />
+<val63 />
+<val64 />
+<val65 />
+<val66 />
+<val67 />
+<val68 />
+<val69 />
+<val70 />
+<val71 />
+<val72 />
+<val73 />
+<val74 />
+<val75 />
+<val76 />
+<val77 />
+<val78 />
+<val79 />
+<val80 />
+<val81 />
+<val82 />
+<val83 />
+<val84 />
+<val85 />
+<val86 />
+<val87 />
+<val88 />
+<val89 />
+<val90 />
+<val91 />
+<val92 />
+<val93 />
+<val94 />
+<val95 />
+<val96 />
+<val97 />
+<val98 />
+<val99 />
+<val100 />
+</BISComDspDatDTO>
+</BISComDspDatListDTO></message></root>

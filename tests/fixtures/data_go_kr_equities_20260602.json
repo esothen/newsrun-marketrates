@@ -1,0 +1,59 @@
+{
+  "response": {
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL SERVICE."
+    },
+    "body": {
+      "items": {
+        "item": [
+          {
+            "basDt": "20260602",
+            "idxNm": "코스피",
+            "idxCsf": "대표지수",
+            "epyItmsCnt": "924",
+            "clpr": "2642.36",
+            "vs": "-12.34",
+            "fltRt": "-0.46",
+            "mkp": "2655.47",
+            "hipr": "2659.12",
+            "lopr": "2635.89",
+            "trqu": "456789012",
+            "mrktTotAmt": "2123456789012"
+          },
+          {
+            "basDt": "20260602",
+            "idxNm": "코스닥",
+            "idxCsf": "대표지수",
+            "epyItmsCnt": "1750",
+            "clpr": "742.15",
+            "vs": "8.23",
+            "fltRt": "1.12",
+            "mkp": "735.18",
+            "hipr": "743.91",
+            "lopr": "733.22",
+            "trqu": "789012345",
+            "mrktTotAmt": "312456789012"
+          },
+          {
+            "basDt": "20260602",
+            "idxNm": "코스피 200",
+            "idxCsf": "파생상품지수",
+            "epyItmsCnt": "200",
+            "clpr": "351.24",
+            "vs": "-1.62",
+            "fltRt": "-0.46",
+            "mkp": "353.45",
+            "hipr": "354.01",
+            "lopr": "350.89",
+            "trqu": "234567890",
+            "mrktTotAmt": "987654321012"
+          }
+        ]
+      },
+      "numOfRows": "50",
+      "pageNo": "1",
+      "totalCount": "3"
+    }
+  }
+}

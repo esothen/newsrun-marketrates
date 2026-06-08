@@ -1,0 +1,1652 @@
+<?xml version="1.0" encoding="UTF-8"?><root><message><proframeHeader>
+<pfmAppName>BIS-KOFIABOND</pfmAppName>
+<pfmSvcName>BISBndSrtPrcSrchSO</pfmSvcName>
+<pfmFnName>selectDay</pfmFnName>
+<pfmGlobalNo>871206200afe009c11066aefe7173aa0</pfmGlobalNo>
+<pfmTrDate>20260602</pfmTrDate>
+<pfmTrTime>20260602154245920</pfmTrTime>
+<pfmClntIp>121.131.76.132</pfmClntIp>
+<pfmResponseDtal></pfmResponseDtal>
+</proframeHeader>
+<systemHeader>
+</systemHeader>
+<BISBndSrtPrcDayListDTO>
+<dbio_total_count_>43</dbio_total_count_>
+<dbio_fetch_seq_>0</dbio_fetch_seq_>
+<dbio_fetch_size_>0</dbio_fetch_size_>
+<dbio_affected_count_>0</dbio_affected_count_>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>국채</largeCategoryMrk>
+<typeNmMrk>국고채권</typeNmMrk>
+<creditRnkMrk>양곡,외평,재정</creditRnkMrk>
+<largeCategoryMrkEng>Government</largeCategoryMrkEng>
+<typeNmMrkEng>KTB</typeNmMrkEng>
+<creditRnkMrkEng>Grain, Fx &amp; Finance</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>1010000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.636</val1>
+<val2>2.737</val2>
+<val3>2.945</val3>
+<val4>3.187</val4>
+<val5>3.430</val5>
+<val6>3.685</val6>
+<val7>3.710</val7>
+<val8>3.790</val8>
+<val9>3.944</val9>
+<val10>3.995</val10>
+<val11>4.113</val11>
+<val12>4.178</val12>
+<val13>4.192</val13>
+<val14>4.200</val14>
+<val15>4.132</val15>
+<val16>4.030</val16>
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>국채</largeCategoryMrk>
+<typeNmMrk>제2종국민주택채권</typeNmMrk>
+<creditRnkMrk>-</creditRnkMrk>
+<largeCategoryMrkEng>Government</largeCategoryMrkEng>
+<typeNmMrkEng>NHB2</typeNmMrkEng>
+<creditRnkMrkEng>-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>1020000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.468</val1>
+<val2>2.582</val2>
+<val3>2.781</val3>
+<val4>2.997</val4>
+<val5>3.253</val5>
+<val6>3.502</val6>
+<val7>3.560</val7>
+<val8>3.692</val8>
+<val9>3.772</val9>
+<val10>3.999</val10>
+<val11>4.064</val11>
+<val12>4.379</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>국채</largeCategoryMrk>
+<typeNmMrk>제1종국민주택채권</typeNmMrk>
+<creditRnkMrk>기타국채</creditRnkMrk>
+<largeCategoryMrkEng>Government</largeCategoryMrkEng>
+<typeNmMrkEng>NHB1</typeNmMrkEng>
+<creditRnkMrkEng>Other Government</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>1030000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.658</val1>
+<val2>2.775</val2>
+<val3>2.958</val3>
+<val4>3.193</val4>
+<val5>3.457</val5>
+<val6>3.715</val6>
+<val7>3.762</val7>
+<val8>3.884</val8>
+<val9>3.964</val9>
+<val10>4.233</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>지방채</largeCategoryMrk>
+<typeNmMrk>서울도시철도공채증권</typeNmMrk>
+<creditRnkMrk>-</creditRnkMrk>
+<largeCategoryMrkEng>Municipal</largeCategoryMrkEng>
+<typeNmMrkEng>Seoul Railroad</typeNmMrkEng>
+<creditRnkMrkEng>-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>2010000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.713</val1>
+<val2>2.861</val2>
+<val3>3.050</val3>
+<val4>3.275</val4>
+<val5>3.531</val5>
+<val6>3.793</val6>
+<val7>3.846</val7>
+<val8>4.008</val8>
+<val9>4.067</val9>
+<val10>4.254</val10>
+<val11>4.345</val11>
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>지방채</largeCategoryMrk>
+<typeNmMrk>지역개발공채증권</typeNmMrk>
+<creditRnkMrk>기타지방채</creditRnkMrk>
+<largeCategoryMrkEng>Municipal</largeCategoryMrkEng>
+<typeNmMrkEng>Regional Development</typeNmMrkEng>
+<creditRnkMrkEng>Other Municipal</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>2020000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.714</val1>
+<val2>2.862</val2>
+<val3>3.050</val3>
+<val4>3.276</val4>
+<val5>3.531</val5>
+<val6>3.794</val6>
+<val7>3.846</val7>
+<val8>4.008</val8>
+<val9>4.068</val9>
+<val10>4.253</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>특수채</largeCategoryMrk>
+<typeNmMrk>공사채 및 공단채</typeNmMrk>
+<creditRnkMrk>정부보증채</creditRnkMrk>
+<largeCategoryMrkEng>Special</largeCategoryMrkEng>
+<typeNmMrkEng>State-owned Co. Bond</typeNmMrkEng>
+<creditRnkMrkEng />
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>3070000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.777</val1>
+<val2>2.907</val2>
+<val3>3.118</val3>
+<val4>3.387</val4>
+<val5>3.578</val5>
+<val6>3.785</val6>
+<val7>3.819</val7>
+<val8>3.928</val8>
+<val9>4.018</val9>
+<val10>4.231</val10>
+<val11>4.261</val11>
+<val12>4.293</val12>
+<val13>4.296</val13>
+<val14>4.323</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>특수채</largeCategoryMrk>
+<typeNmMrk>공사채 및 공단채</typeNmMrk>
+<creditRnkMrk>AAA</creditRnkMrk>
+<largeCategoryMrkEng>Special</largeCategoryMrkEng>
+<typeNmMrkEng>State-owned Co. Bond</typeNmMrkEng>
+<creditRnkMrkEng>AAA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>3030110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.840</val1>
+<val2>2.995</val2>
+<val3>3.224</val3>
+<val4>3.450</val4>
+<val5>3.684</val5>
+<val6>3.901</val6>
+<val7>3.938</val7>
+<val8>4.065</val8>
+<val9>4.143</val9>
+<val10>4.228</val10>
+<val11>4.325</val11>
+<val12>4.367</val12>
+<val13>4.374</val13>
+<val14>4.408</val14>
+<val15>4.338</val15>
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>특수채</largeCategoryMrk>
+<typeNmMrk>공사채 및 공단채</typeNmMrk>
+<creditRnkMrk>AA+</creditRnkMrk>
+<largeCategoryMrkEng>Special</largeCategoryMrkEng>
+<typeNmMrkEng>State-owned Co. Bond</typeNmMrkEng>
+<creditRnkMrkEng>AA+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>3040121</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.889</val1>
+<val2>3.041</val2>
+<val3>3.283</val3>
+<val4>3.501</val4>
+<val5>3.744</val5>
+<val6>4.002</val6>
+<val7>4.041</val7>
+<val8>4.175</val8>
+<val9>4.248</val9>
+<val10>4.353</val10>
+<val11>4.462</val11>
+<val12>4.561</val12>
+<val13>4.589</val13>
+<val14>4.651</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>특수채</largeCategoryMrk>
+<typeNmMrk>공사채 및 공단채</typeNmMrk>
+<creditRnkMrk>AA</creditRnkMrk>
+<largeCategoryMrkEng>Special</largeCategoryMrkEng>
+<typeNmMrkEng>State-owned Co. Bond</typeNmMrkEng>
+<creditRnkMrkEng>AA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>3040120</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.943</val1>
+<val2>3.096</val2>
+<val3>3.351</val3>
+<val4>3.583</val4>
+<val5>3.859</val5>
+<val6>4.121</val6>
+<val7>4.174</val7>
+<val8>4.305</val8>
+<val9>4.375</val9>
+<val10>4.482</val10>
+<val11>4.599</val11>
+<val12>4.703</val12>
+<val13>4.740</val13>
+<val14>4.806</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>특수채</largeCategoryMrk>
+<typeNmMrk>한국주택금융공사유동화증권</typeNmMrk>
+<creditRnkMrk>MBS</creditRnkMrk>
+<largeCategoryMrkEng>Special</largeCategoryMrkEng>
+<typeNmMrkEng>State-owned Co. Bond</typeNmMrkEng>
+<creditRnkMrkEng>MBS</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>3060000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.834</val1>
+<val2>2.995</val2>
+<val3>3.227</val3>
+<val4>3.458</val4>
+<val5>3.699</val5>
+<val6>3.933</val6>
+<val7>3.969</val7>
+<val8>4.098</val8>
+<val9>4.170</val9>
+<val10>4.258</val10>
+<val11>4.347</val11>
+<val12>4.400</val12>
+<val13>4.397</val13>
+<val14>4.431</val14>
+<val15>4.356</val15>
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>통안증권</largeCategoryMrk>
+<typeNmMrk>-</typeNmMrk>
+<creditRnkMrk>-</creditRnkMrk>
+<largeCategoryMrkEng>MSB</largeCategoryMrkEng>
+<typeNmMrkEng>-</typeNmMrkEng>
+<creditRnkMrkEng>-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>4000000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.639</val1>
+<val2>2.733</val2>
+<val3>2.842</val3>
+<val4>3.021</val4>
+<val5>3.453</val5>
+<val6>3.700</val6>
+<val7>3.722</val7>
+<val8>3.828</val8>
+<val9 />
+<val10 />
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>커버드본드</largeCategoryMrk>
+<typeNmMrk>-</typeNmMrk>
+<creditRnkMrk>AAA</creditRnkMrk>
+<largeCategoryMrkEng />
+<typeNmMrkEng />
+<creditRnkMrkEng />
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>4050000</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.845</val1>
+<val2>3.011</val2>
+<val3>3.237</val3>
+<val4>3.460</val4>
+<val5>3.711</val5>
+<val6>3.884</val6>
+<val7>3.936</val7>
+<val8>4.070</val8>
+<val9>4.131</val9>
+<val10>4.273</val10>
+<val11>4.335</val11>
+<val12>4.542</val12>
+<val13>4.688</val13>
+<val14>4.853</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>금융채 I(은행채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AAA(산금채)</creditRnkMrk>
+<largeCategoryMrkEng>Financial I (Bank)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AAA (KDB)</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>5010110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.834</val1>
+<val2>2.998</val2>
+<val3>3.222</val3>
+<val4>3.428</val4>
+<val5>3.671</val5>
+<val6>3.841</val6>
+<val7>3.875</val7>
+<val8>3.993</val8>
+<val9>4.045</val9>
+<val10>4.232</val10>
+<val11>4.275</val11>
+<val12>4.505</val12>
+<val13>4.641</val13>
+<val14>4.813</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>금융채 I(은행채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AAA(중금채)</creditRnkMrk>
+<largeCategoryMrkEng>Financial I (Bank)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AAA (SME)</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>5020110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.834</val1>
+<val2>2.998</val2>
+<val3>3.222</val3>
+<val4>3.428</val4>
+<val5>3.671</val5>
+<val6>3.841</val6>
+<val7>3.875</val7>
+<val8>3.993</val8>
+<val9>4.048</val9>
+<val10>4.238</val10>
+<val11>4.298</val11>
+<val12>4.532</val12>
+<val13>4.669</val13>
+<val14>4.842</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>금융채 I(은행채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AAA</creditRnkMrk>
+<largeCategoryMrkEng>Financial I (Bank)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AAA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>5030110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.856</val1>
+<val2>3.023</val2>
+<val3>3.251</val3>
+<val4>3.477</val4>
+<val5>3.732</val5>
+<val6>3.889</val6>
+<val7>3.939</val7>
+<val8>4.080</val8>
+<val9>4.142</val9>
+<val10>4.288</val10>
+<val11>4.377</val11>
+<val12>4.603</val12>
+<val13>4.747</val13>
+<val14>4.918</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>금융채 I(은행채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA</creditRnkMrk>
+<largeCategoryMrkEng>Financial I (Bank)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>5040120</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.037</val1>
+<val2>3.218</val2>
+<val3>3.448</val3>
+<val4>3.692</val4>
+<val5>3.990</val5>
+<val6>4.201</val6>
+<val7>4.266</val7>
+<val8>4.394</val8>
+<val9>4.462</val9>
+<val10>4.629</val10>
+<val11>4.741</val11>
+<val12>5.014</val12>
+<val13>5.232</val13>
+<val14>5.465</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>금융채 I(은행채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A+</creditRnkMrk>
+<largeCategoryMrkEng>Financial I (Bank)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>5050131</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.283</val1>
+<val2>3.528</val2>
+<val3>3.781</val3>
+<val4>4.045</val4>
+<val5>4.354</val5>
+<val6>4.568</val6>
+<val7>4.627</val7>
+<val8>4.766</val8>
+<val9>4.834</val9>
+<val10>5.001</val10>
+<val11>5.150</val11>
+<val12>5.492</val12>
+<val13>5.683</val13>
+<val14>5.903</val14>
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA+</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010121</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.991</val1>
+<val2>3.115</val2>
+<val3>3.369</val3>
+<val4>3.651</val4>
+<val5>3.928</val5>
+<val6>4.179</val6>
+<val7>4.198</val7>
+<val8>4.301</val8>
+<val9>4.334</val9>
+<val10>4.378</val10>
+<val11>4.682</val11>
+<val12>5.551</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA0</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010122</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.012</val1>
+<val2>3.133</val2>
+<val3>3.385</val3>
+<val4>3.670</val4>
+<val5>3.951</val5>
+<val6>4.206</val6>
+<val7>4.225</val7>
+<val8>4.361</val8>
+<val9>4.394</val9>
+<val10>4.541</val10>
+<val11>4.898</val11>
+<val12>5.715</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA-</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010123</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.032</val1>
+<val2>3.170</val2>
+<val3>3.438</val3>
+<val4>3.733</val4>
+<val5>4.017</val5>
+<val6>4.291</val6>
+<val7>4.316</val7>
+<val8>4.456</val8>
+<val9>4.502</val9>
+<val10>4.644</val10>
+<val11>5.114</val11>
+<val12>5.947</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A+</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010131</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.294</val1>
+<val2>3.574</val2>
+<val3>3.862</val3>
+<val4>4.079</val4>
+<val5>4.370</val5>
+<val6>4.774</val6>
+<val7>4.951</val7>
+<val8>5.242</val8>
+<val9>5.522</val9>
+<val10>5.778</val10>
+<val11>6.013</val11>
+<val12>6.639</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A0</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010132</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.808</val1>
+<val2>4.158</val2>
+<val3>4.508</val3>
+<val4>4.750</val4>
+<val5>5.059</val5>
+<val6>5.529</val6>
+<val7>5.705</val7>
+<val8>6.016</val8>
+<val9>6.210</val9>
+<val10>6.440</val10>
+<val11>6.543</val11>
+<val12>7.060</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A-</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010133</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>4.315</val1>
+<val2>4.777</val2>
+<val3>5.098</val3>
+<val4>5.307</val4>
+<val5>5.616</val5>
+<val6>6.090</val6>
+<val7>6.336</val7>
+<val8>6.658</val8>
+<val9>6.881</val9>
+<val10>7.088</val10>
+<val11>7.191</val11>
+<val12>7.705</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>**금융채 II(금융기관채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>BBB</creditRnkMrk>
+<largeCategoryMrkEng>**Financial II (Financial Inst)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>BBB</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>6010210</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>5.427</val1>
+<val2>6.076</val2>
+<val3>6.546</val3>
+<val4>6.834</val4>
+<val5>7.208</val5>
+<val6>7.964</val6>
+<val7>8.294</val7>
+<val8>8.649</val8>
+<val9>8.806</val9>
+<val10>9.098</val10>
+<val11>9.304</val11>
+<val12>10.016</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>***보증</typeNmMrk>
+<creditRnkMrk>특수은행,우량시중은행</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>***Guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>Spcl Bnk, Good Commercial Bnk</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7020110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.887</val1>
+<val2>3.033</val2>
+<val3>3.266</val3>
+<val4>3.487</val4>
+<val5>3.752</val5>
+<val6>3.960</val6>
+<val7>4.005</val7>
+<val8>4.104</val8>
+<val9 />
+<val10>4.288</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>***보증</typeNmMrk>
+<creditRnkMrk>시중은행</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>***Guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>Commecial Bank</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7020120</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.937</val1>
+<val2>3.085</val2>
+<val3>3.328</val3>
+<val4>3.559</val4>
+<val5>3.839</val5>
+<val6>4.064</val6>
+<val7>4.120</val7>
+<val8>4.241</val8>
+<val9 />
+<val10>4.416</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>***보증</typeNmMrk>
+<creditRnkMrk>우량지방은행</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>***Guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>Good Local Bank</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7020130</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.040</val1>
+<val2>3.196</val2>
+<val3>3.453</val3>
+<val4>3.696</val4>
+<val5>4.012</val5>
+<val6>4.257</val6>
+<val7>4.323</val7>
+<val8>4.453</val8>
+<val9 />
+<val10>4.708</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>***보증</typeNmMrk>
+<creditRnkMrk>기타금융기관</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>***Guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>Other Fin Inst</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7020210</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.121</val1>
+<val2>3.314</val2>
+<val3>3.651</val3>
+<val4>3.917</val4>
+<val5>4.325</val5>
+<val6>4.745</val6>
+<val7>4.849</val7>
+<val8>5.022</val8>
+<val9 />
+<val10>5.313</val10>
+<val11 />
+<val12 />
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AAA</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AAA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>2.954</val1>
+<val2>3.073</val2>
+<val3>3.313</val3>
+<val4>3.540</val4>
+<val5>3.833</val5>
+<val6>4.111</val6>
+<val7>4.156</val7>
+<val8>4.218</val8>
+<val9>4.253</val9>
+<val10>4.327</val10>
+<val11>4.420</val11>
+<val12>4.670</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA+</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010121</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.027</val1>
+<val2>3.157</val2>
+<val3>3.405</val3>
+<val4>3.628</val4>
+<val5>3.896</val5>
+<val6>4.186</val6>
+<val7>4.230</val7>
+<val8>4.316</val8>
+<val9>4.350</val9>
+<val10>4.418</val10>
+<val11>4.522</val11>
+<val12>4.953</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA0</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010122</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.061</val1>
+<val2>3.184</val2>
+<val3>3.436</val3>
+<val4>3.662</val4>
+<val5>3.936</val5>
+<val6>4.216</val6>
+<val7>4.264</val7>
+<val8>4.353</val8>
+<val9>4.390</val9>
+<val10>4.484</val10>
+<val11>4.619</val11>
+<val12>5.290</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA-</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010123</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.087</val1>
+<val2>3.210</val2>
+<val3>3.467</val3>
+<val4>3.696</val4>
+<val5>3.968</val5>
+<val6>4.262</val6>
+<val7>4.309</val7>
+<val8>4.406</val8>
+<val9>4.454</val9>
+<val10>4.587</val10>
+<val11>4.816</val11>
+<val12>5.654</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A+</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010131</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.162</val1>
+<val2>3.292</val2>
+<val3>3.588</val3>
+<val4>3.843</val4>
+<val5>4.187</val5>
+<val6>4.544</val6>
+<val7>4.627</val7>
+<val8>4.789</val8>
+<val9>4.960</val9>
+<val10>5.264</val10>
+<val11>5.489</val11>
+<val12>6.236</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A0</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010132</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.261</val1>
+<val2>3.409</val2>
+<val3>3.731</val3>
+<val4>4.002</val4>
+<val5>4.365</val5>
+<val6>4.729</val6>
+<val7>4.831</val7>
+<val8>5.062</val8>
+<val9>5.321</val9>
+<val10>5.710</val10>
+<val11>5.949</val11>
+<val12>6.698</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A-</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010133</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.491</val1>
+<val2>3.657</val2>
+<val3>4.003</val3>
+<val4>4.272</val4>
+<val5>4.678</val5>
+<val6>5.076</val6>
+<val7>5.240</val7>
+<val8>5.520</val8>
+<val9>5.819</val9>
+<val10>6.300</val10>
+<val11>6.478</val11>
+<val12>7.210</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>BBB+</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>BBB+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010211</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.834</val1>
+<val2>4.351</val2>
+<val3>4.977</val3>
+<val4>5.334</val4>
+<val5>6.170</val5>
+<val6>7.116</val6>
+<val7>7.440</val7>
+<val8>7.792</val8>
+<val9>7.972</val9>
+<val10>8.179</val10>
+<val11>8.279</val11>
+<val12>8.700</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>BBB0</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>BBB0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010212</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>4.216</val1>
+<val2>4.864</val2>
+<val3>5.567</val3>
+<val4>6.021</val4>
+<val5>6.986</val5>
+<val6>8.071</val6>
+<val7>8.478</val7>
+<val8>8.840</val8>
+<val9>9.019</val9>
+<val10>9.230</val10>
+<val11>9.332</val11>
+<val12>9.796</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 I(공모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>BBB-</creditRnkMrk>
+<largeCategoryMrkEng>Corporate I (Publicly-offered)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>BBB-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>7010213</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>4.895</val1>
+<val2>5.666</val2>
+<val3>6.503</val3>
+<val4>7.017</val4>
+<val5>8.114</val5>
+<val6>9.239</val6>
+<val7>9.723</val7>
+<val8>10.204</val8>
+<val9>10.391</val9>
+<val10>10.580</val10>
+<val11>10.677</val11>
+<val12>11.151</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 II(사모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AAA</creditRnkMrk>
+<largeCategoryMrkEng>Corporate II (Privately-placed)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AAA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>8010110</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.032</val1>
+<val2>3.182</val2>
+<val3>3.436</val3>
+<val4>3.667</val4>
+<val5>3.973</val5>
+<val6>4.263</val6>
+<val7>4.317</val7>
+<val8>4.388</val8>
+<val9>4.435</val9>
+<val10>4.527</val10>
+<val11>4.650</val11>
+<val12>4.934</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 II(사모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>AA</creditRnkMrk>
+<largeCategoryMrkEng>Corporate II (Privately-placed)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>AA</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>8010120</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.175</val1>
+<val2>3.339</val2>
+<val3>3.607</val3>
+<val4>3.836</val4>
+<val5>4.123</val5>
+<val6>4.418</val6>
+<val7>4.472</val7>
+<val8>4.571</val8>
+<val9>4.619</val9>
+<val10>4.732</val10>
+<val11>4.887</val11>
+<val12>5.563</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 II(사모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A+</creditRnkMrk>
+<largeCategoryMrkEng>Corporate II (Privately-placed)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A+</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>8010131</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.354</val1>
+<val2>3.530</val2>
+<val3>3.847</val3>
+<val4>4.116</val4>
+<val5>4.479</val5>
+<val6>4.850</val6>
+<val7>4.952</val7>
+<val8>5.132</val8>
+<val9>5.318</val9>
+<val10>5.643</val10>
+<val11>5.910</val11>
+<val12>6.688</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 II(사모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A0</creditRnkMrk>
+<largeCategoryMrkEng>Corporate II (Privately-placed)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A0</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>8010132</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.475</val1>
+<val2>3.679</val2>
+<val3>4.022</val3>
+<val4>4.305</val4>
+<val5>4.681</val5>
+<val6>5.071</val6>
+<val7>5.188</val7>
+<val8>5.439</val8>
+<val9>5.732</val9>
+<val10>6.135</val10>
+<val11>6.413</val11>
+<val12>7.200</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+<BISBndSrtPrcDayDTO>
+<standardDt />
+<largeCategoryMrk>회사채 II(사모사채)</largeCategoryMrk>
+<typeNmMrk>무보증</typeNmMrk>
+<creditRnkMrk>A-</creditRnkMrk>
+<largeCategoryMrkEng>Corporate II (Privately-placed)</largeCategoryMrkEng>
+<typeNmMrkEng>Non-guaranteed</typeNmMrkEng>
+<creditRnkMrkEng>A-</creditRnkMrkEng>
+<koreanShotNm>평가사 평균(`23.1.9~)</koreanShotNm>
+<engShotNm>AVG</engShotNm>
+<marketEsttypGb />
+<mainSubtic />
+<attrCd />
+<remainTrmCtgy />
+<remainEngTrmContContent />
+<innerPrcVlu />
+<reportCompCd>A20000</reportCompCd>
+<sigaBrnCd>8010133</sigaBrnCd>
+<applyGbCd />
+<applyGbCd2 />
+<val1>3.740</val1>
+<val2>3.959</val2>
+<val3>4.332</val3>
+<val4>4.620</val4>
+<val5>5.034</val5>
+<val6>5.450</val6>
+<val7>5.630</val7>
+<val8>5.935</val8>
+<val9>6.249</val9>
+<val10>6.759</val10>
+<val11>6.970</val11>
+<val12>7.735</val12>
+<val13 />
+<val14 />
+<val15 />
+<val16 />
+<val20 />
+</BISBndSrtPrcDayDTO>
+</BISBndSrtPrcDayListDTO></message></root>

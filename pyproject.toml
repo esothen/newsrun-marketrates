@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newsrun-rates"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "openpyxl",
+    "python-dotenv",
+    "pyyaml",
+    "holidays",
+]
+
+[project.scripts]
+newsrun = "newsrun_rates.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

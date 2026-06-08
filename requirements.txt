@@ -1,0 +1,10 @@
+requests
+pandas
+openpyxl
+beautifulsoup4
+lxml
+python-dotenv
+pydantic
+PyYAML
+python-dateutil
+pytest

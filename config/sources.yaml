@@ -1,0 +1,8 @@
+sources:
+  kofia_freesis_equities:
+    method: public_market_panel_parser
+    source_name: KOFIA FreeSIS
+    output_source_label: 한국거래소
+    update_rule: "Use after domestic equity market close, at/after 15:30 KST."
+    date_rule: today_after_1530_kst
+    raw_snapshot_prefix: kofia_freesis_equities

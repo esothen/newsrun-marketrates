@@ -1,0 +1,16 @@
+instruments:
+  - item_code: kospi
+    display_name: KOSPI
+    section: 국내증시 - 한국거래소
+    source: kofia_freesis_equities
+    change_format: percent
+    unit: index
+    date_rule: today_after_1530_kst
+
+  - item_code: kosdaq
+    display_name: KOSDAQ
+    section: 국내증시 - 한국거래소
+    source: kofia_freesis_equities
+    change_format: percent
+    unit: index
+    date_rule: today_after_1530_kst
